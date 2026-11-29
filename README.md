@@ -1,6 +1,6 @@
-# HMK Chia File
+# Chia File
 
-Mở **HMK-ChiaFile.exe** trên Windows có .NET Framework 4.5 trở lên. Ứng dụng chạy ngoại tuyến, dưới tài khoản người dùng thường.
+Mở **chiafile.exe** trên Windows có .NET Framework 4.5 trở lên. Ứng dụng chạy ngoại tuyến, dưới tài khoản người dùng thường.
 
 ## Chia và gửi lần đầu
 

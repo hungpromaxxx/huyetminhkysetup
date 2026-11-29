@@ -7,7 +7,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-[assembly: AssemblyTitle("HMK Chia File")]
+[assembly: AssemblyTitle("Chia File")]
 [assembly: AssemblyDescription("Chia, gửi cập nhật và ghép tệp ngoại tuyến")]
 [assembly: AssemblyVersion("1.0.0.0")]
 
@@ -37,7 +37,7 @@ namespace HmkParts
 
         public Window()
         {
-            Text = "HMK Chia File"; Font = new Font("Segoe UI", 10);
+            Text = "Chia File"; Font = new Font("Segoe UI", 10);
             AutoScaleMode = AutoScaleMode.Dpi;
             Icon = Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
             ClientSize = new Size(706, 498); MinimumSize = new Size(590, 500);
